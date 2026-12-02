@@ -31,3 +31,15 @@ div {
   margin-left: 20px;
   padding: 30px;
 }
+
+.border {
+  display: block;
+  margin: auto;
+  width: 95%;
+  height: auto;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 20px;
+}
