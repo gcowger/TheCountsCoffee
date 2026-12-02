@@ -38,6 +38,7 @@ p a {
   font-style: bold;
   text-align: center;
   padding: 50%;
+  text-size: 2em;
   color: rgb(116, 13, 37)
 }
 
@@ -74,6 +75,30 @@ p a:hover {
   font-weight: 600;
   font-size: 2em;  
   color: red;
+  
+}
+
+.container {
+  position: relative;
+  color: black;
+}
+
+.righttext {
+  position: absolute;
+  text-size: 1.5em;
+  top: 10px;
+  left: 50%;
+  right: 20%;
+  color: black;
+}
+
+.imgtext {
+  position: absolute;
+  text-size: 2em;
+  top: 400px;
+  right: 45%;
+  left: 20%;
+  color: white;
 }
 
 
