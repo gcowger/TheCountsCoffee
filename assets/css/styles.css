@@ -64,3 +64,16 @@ p a:hover {
   font-size: 2em;
   color: red;
 }
+
+.fixed {
+  position: fixed;
+  bottom: 20px;
+  font-family: "Amarante", serif;
+  padding-right: 60%;
+  text-align: left;
+  font-weight: 600;
+  font-size: 2em;  
+  color: red;
+}
+
+
