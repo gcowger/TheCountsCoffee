@@ -5,7 +5,7 @@
 }
 
 body.container {
-	background-color:rgb(147, 145, 141);
+	background-color:rgb(225, 220, 211);
 	border: 2px solid black;
 	margin-top: 20px;
 	margin-bottom:20px;
@@ -30,6 +30,20 @@ div {
   color: black;
   margin-left: 20px;
   padding: 30px;
+}
+
+p a {
+  font-family: "Loved by the King", cursive;
+  font-weight: 400;
+  font-style: bold;
+  text-align: center;
+  padding: 50%;
+  color: rgb(116, 13, 37)
+}
+
+p a:hover {
+  color: red;
+  text-align: center;
 }
 
 .border {
