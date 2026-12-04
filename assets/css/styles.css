@@ -85,7 +85,7 @@ p a:hover {
 
 .righttext {
   position: absolute;
-  text-size: 2em;
+  font-size: 2em;
   top: 10px;
   left: 50%;
   right: 20%;
@@ -94,7 +94,7 @@ p a:hover {
 
 .imgtext {
   position: absolute;
-  text-size: 3em;
+  font-size: 1.5em;
   top: 400px;
   right: 45%;
   left: 20%;
@@ -111,7 +111,7 @@ p a:hover {
 .popup .popuptext {
   visibility: hidden;
   font-family: "Amarante", serif;
-  width: 200px;
+  width: 280px;
   background-color: #ff0000;
   color: #fff;
   text-align: left;
@@ -140,5 +140,13 @@ p a:hover {
   animation: fadeIn 1s
 }
 
+.ordertext {
+  background-color: rgb(225, 220, 211);
+  height: 20px;
+  width: 300px;
+  padding: 40%; 
+  border-color: red;
+  color: black;
+}
 
 
