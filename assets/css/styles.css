@@ -37,8 +37,8 @@ p a {
   font-weight: 400;
   font-style: bold;
   text-align: center;
-  padding: 50%;
-  font-size: 2em;
+  padding: 4%;
+  font-size: 1em;
   color: rgb(116, 13, 37)
 }
 
@@ -93,6 +93,14 @@ p a:hover {
   text-shadow: 2px 2px 2px #ff0000;
 }
 
+.morerighttext {
+  position: fixed;
+  width: 40%;
+  box-align: right;
+  bottom: 20px;
+  font-size: 1em;
+}
+
 .imgtext {
   position: absolute;
   font-size: 1.5em;
@@ -102,7 +110,23 @@ p a:hover {
   color: white;
 }
 
+.imgtext2 {
+  position: absolute;
+  font-size: 1.5em;
+  top: 400px;
+  right: 60%;
+  left: 10%;
+  color: white;
+}
+
 .popup {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  color:#ff0000;
+}
+
+.popup2 {
   position: relative;
   display: inline-block;
   cursor: pointer;
@@ -135,11 +159,13 @@ p a:hover {
   border-color: #ff0000 transparent transparent transparent;
 }
 
+
 .popup .show {
   visibility: visible;
   -webkit-animation: fadeIn 1s;
   animation: fadeIn 1s
 }
+
 
 .order_page {
   position: sticky;
@@ -161,6 +187,7 @@ p a:hover {
   border: black 1px solid;
   box-shadow: 10px 10px 5px rgba(15, 0, 40, .2);
 }
+
 
 
 
